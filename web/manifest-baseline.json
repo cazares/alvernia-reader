@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "bookVersion": "bv_ea1e163e7931eca3",
+  "bookVersion": "bv_f6a9485bc978d3f0",
   "totalPages": 372,
-  "builtFromShellBuild": 481,
+  "builtFromShellBuild": 482,
   "minShellBuild": 400,
-  "generatedAt": "2026-09-05T19:28:29.696Z",
+  "generatedAt": "2026-12-05T16:39:13.309Z",
   "sourcePdfSha256": "415d8e23f6937aa86d73e4538ebf0b6cd53907d085a63cd39dce3e0e8335761e",
   "sourcePdfPages": 372,
   "songIndexDigest": "0003e0ed142f06496a007200b16e270761e17709662739fde192bbcf4ada092f",
@@ -1511,8 +1511,8 @@
     {
       "p": "app.js",
       "n": 236019,
-      "h": "5582bb334d7855db6cc643352c56b3c4c6b6eb195a50eaf3e7a2fa5a93099b56",
-      "m": "a1bd50afcd0aed4e7a26b84c1dec1168"
+      "h": "bc388362999ca98da5aa12a944b1904af05a56c2d05700fd3659571c5f503c2b",
+      "m": "13cd4014632478881e1fda99d3764557"
     },
     {
       "p": "books.json",
@@ -3797,8 +3797,8 @@
     {
       "p": "index.html",
       "n": 33058,
-      "h": "c38eff19aee11e81470a5b72ac3223d0d962c7c39f4ba3378c8b16eac2dfa4f3",
-      "m": "c69be7ca0006d8c65c45b2fe2e28d1c9"
+      "h": "d70015501c9ec36ee4f1401deb9e03251acd8bdfe202a32e8d858bdfbf483694",
+      "m": "19c41477e58154229d52aa8632e77f60"
     },
     {
       "p": "lib/svRelayRoom.js",
@@ -3839,8 +3839,8 @@
     {
       "p": "sw.js",
       "n": 29815,
-      "h": "5efa8c9be46c04e47c8ebf8a2863864e263149e1248bfe8f4e5bf16a5fc54190",
-      "m": "1a3a43328a0337b69582e175e0acaea1"
+      "h": "ea531ab5e655d91b87c57e85147242032c244048a135089f3e64d6f37bc0d9c0",
+      "m": "042e410da586cd5573e739c1777b8852"
     }
   ]
 }
