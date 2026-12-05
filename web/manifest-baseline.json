@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "bookVersion": "bv_f6a9485bc978d3f0",
-  "totalPages": 372,
-  "builtFromShellBuild": 482,
+  "bookVersion": "bv_4a916f786c6dd874",
+  "totalPages": 373,
+  "builtFromShellBuild": 483,
   "minShellBuild": 400,
-  "generatedAt": "2026-12-05T16:39:13.309Z",
-  "sourcePdfSha256": "415d8e23f6937aa86d73e4538ebf0b6cd53907d085a63cd39dce3e0e8335761e",
-  "sourcePdfPages": 372,
-  "songIndexDigest": "0003e0ed142f06496a007200b16e270761e17709662739fde192bbcf4ada092f",
+  "generatedAt": "2026-12-05T22:57:13.054Z",
+  "sourcePdfSha256": "a47dc03fadc7b00ab28a0f7d2ebfb593486a3677e42a5a842141651d91567849",
+  "sourcePdfPages": 373,
+  "songIndexDigest": "5bef7138a6772be5d6bc876ec89a72e607b89a33d9a0d383f2353bdd4d21851d",
   "firstSong": 1,
-  "lastSong": 372,
+  "lastSong": 373,
   "songPages": [
     [
       1,
@@ -1498,6 +1498,10 @@
     [
       372,
       372
+    ],
+    [
+      373,
+      373
     ]
   ],
   "pagePadWidth": 3,
@@ -1511,20 +1515,20 @@
     {
       "p": "app.js",
       "n": 236019,
-      "h": "bc388362999ca98da5aa12a944b1904af05a56c2d05700fd3659571c5f503c2b",
-      "m": "13cd4014632478881e1fda99d3764557"
+      "h": "39f2f60bf74d386bd64ffff088509219e4d4cbd2c025129df5d45f8c239732e2",
+      "m": "a7de46d7484cfac60c426c02697e48c6"
     },
     {
       "p": "books.json",
       "n": 88,
-      "h": "1f2508be6467b502ebca85b2c6761e09cf8624933336fab5321a68f8643ae638",
-      "m": "6a32cbf701f69bf7fc68a82c62c9393d"
+      "h": "6c9caeb75764281ceadb6f15aa5d5899f4ac72c8eee4c9ed9c080464aa7a9866",
+      "m": "3c59a92104e4b9c382a616a53ca3ff99"
     },
     {
       "p": "books/standard/pages.json",
-      "n": 213467,
-      "h": "3db93dda809a0ba1503287075983c02e16529f02ce0f0142f299cf5ff0063082",
-      "m": "0e8093c9e12ec56df3bbf4f9168415fb"
+      "n": 214202,
+      "h": "ac0bad1bf54e2bf61376ce2128a8522283cf64f6d03ab037ca50fa52fefba059",
+      "m": "3d6948abcffe58816a80420a9e9ce304"
     },
     {
       "p": "books/standard/pages/page-001.webp",
@@ -3759,22 +3763,28 @@
       "m": "14588f10e7285b9aa32451587014a185"
     },
     {
+      "p": "books/standard/pages/page-373.webp",
+      "n": 84540,
+      "h": "07637fa9241d0f390516b4b60c45f69d88d0668c52ae7b677a4d6e888285e57b",
+      "m": "65efea6ff236688bed05079c24661bc4"
+    },
+    {
       "p": "books/standard/search-index.json",
-      "n": 142866,
-      "h": "01b2439ede10ed45029c0a8712c1745b532fdef7275140dd56c232e10fb09f3a",
-      "m": "41c003c452ca1a0d98a36b4ca3cc346f"
+      "n": 143312,
+      "h": "4e1ab79a35007114b1059bb1fac79ef51784cc5f3843b032b9cce7fdb31a39ec",
+      "m": "7ccb62e180b0ff50d85eb0dff38d10be"
     },
     {
       "p": "books/standard/song-search-index.json",
-      "n": 546459,
-      "h": "5292dc5bbe35d41b37ef5bab06554a3382dc5a34baaf3d7a4cc499b70d94f11b",
-      "m": "bd23fa34b8f4567effe886ea0791e1e5"
+      "n": 547971,
+      "h": "4aff2cd68ce68f69ed1abce1d52f22e1d7cadbc13067668dc72d65d05141cac1",
+      "m": "09c538bbfa047829e0d36c447590a168"
     },
     {
       "p": "books/standard/song-titles.json",
-      "n": 9327,
-      "h": "babeb6123b174c9b3d27ac280f9e6e19e3af4cf6dd78ad17afa112beff6bd1fb",
-      "m": "7814ebde4a9a46138a7d24a7b5118d11"
+      "n": 9361,
+      "h": "a74e72b15da57b078433820840d19d09b663dadc54ef77474504d22e80181a19",
+      "m": "49834c928fd0208feedfcaab0d835fc4"
     },
     {
       "p": "icon-192.png",
@@ -3797,8 +3807,8 @@
     {
       "p": "index.html",
       "n": 33058,
-      "h": "d70015501c9ec36ee4f1401deb9e03251acd8bdfe202a32e8d858bdfbf483694",
-      "m": "19c41477e58154229d52aa8632e77f60"
+      "h": "a7dfed3daa2f9d585b166ab9d9b10b4869895761e3b277aa936ead78870cfca0",
+      "m": "46cfe75d6c6eccb1661d1cbaad9e1d2d"
     },
     {
       "p": "lib/svRelayRoom.js",
@@ -3839,8 +3849,8 @@
     {
       "p": "sw.js",
       "n": 29815,
-      "h": "ea531ab5e655d91b87c57e85147242032c244048a135089f3e64d6f37bc0d9c0",
-      "m": "042e410da586cd5573e739c1777b8852"
+      "h": "2cd4e956be077858b9a424563c9853f3df05bdf811b4f6fbcea80d8dc0d29c06",
+      "m": "e6eb30ee9e990209ca32f83afc007ea1"
     }
   ]
 }
